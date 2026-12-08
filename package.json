@@ -1,0 +1,16 @@
+{
+  "name": "typescript-learning",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lesson": "bun run",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test",
+    "fmt": "bunx prettier --write ."
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.7.0"
+  }
+}
